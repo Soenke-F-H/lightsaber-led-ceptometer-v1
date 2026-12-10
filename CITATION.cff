@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these open-hardware PCB designs or technical drawings, please cite them using this metadata."
 title: "Open-Hardware Low-Cost LED-Line Ceptometer (Lightsaber PAR Sensor V1) — KiCad PCB & Technical Drawings"
 type: dataset
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-10"
 license: CC-BY-4.0
 keywords:
@@ -20,37 +20,35 @@ authors:
     affiliation: "Institute of Landscape Ecology and Resources Management (ILR), iFZ, Justus Liebig University Giessen, Germany"
   - given-names: John
     family-names: Clifton-Brown
+    orcid: "https://orcid.org/0000-0001-6477-5452"
     affiliation: "Department of Agronomy and Plant Breeding, iFZ, Justus Liebig University Giessen, Germany"
   - given-names: Franziska
     family-names: Deppe
+    orcid: "https://orcid.org/0000-0001-9550-4962"
     affiliation: "Institute of Landscape Ecology and Resources Management (ILR), iFZ, Justus Liebig University Giessen, Germany"
-  - given-names: Kujtim
-    family-names: Gashi
-    affiliation: "Department of Agronomy and Plant Breeding, iFZ, Justus Liebig University Giessen, Germany"
-  - given-names: Andreas
-    family-names: Gattinger
-    affiliation: "Institute for Organic Farming, Justus Liebig University Giessen, Germany"
+  - given-names: Lukas
+    family-names: Engelbach
+    affiliation: "Institute of Agronomy and Crop Physiology, Justus Liebig University Giessen, Germany"
   - given-names: Helene
     family-names: Garre
+    orcid: "https://orcid.org/0009-0007-0503-2940"
     affiliation: "Leibniz Centre for Agricultural Landscape Research (ZALF), Germany"
+  - given-names: Kujtim
+    family-names: Gashi
+    orcid: "https://orcid.org/0009-0003-4918-8921"
+    affiliation: "Department of Agronomy and Plant Breeding, iFZ, Justus Liebig University Giessen, Germany"
   - given-names: Christian
     family-names: Hufschild
     affiliation: "Institute of Landscape Ecology and Resources Management (ILR), iFZ, Justus Liebig University Giessen, Germany"
-  - given-names: Henning
-    family-names: Kasten
-    affiliation: "Technical University of Applied Sciences Würzburg-Schweinfurt (THWS), Germany"
   - given-names: Philipp
     family-names: Kraft
+    orcid: "https://orcid.org/0000-0002-0991-8366"
     affiliation: "Institute of Landscape Ecology and Resources Management (ILR), iFZ, Justus Liebig University Giessen, Germany"
-  - given-names: Wolfgang
-    family-names: Ley
-    affiliation: "Basteley, Heuchelheim, Germany"
-  - given-names: Wiebke
-    family-names: Niether
-    affiliation: "Institute for Organic Farming, Justus Liebig University Giessen, Germany"
   - given-names: Yavar
     family-names: Vaziritabar
+    orcid: "https://orcid.org/0000-0002-0459-0859"
     affiliation: "Institute of Agronomy and Crop Physiology, Justus Liebig University Giessen, Germany"
   - given-names: Lutz
     family-names: Breuer
+    orcid: "https://orcid.org/0000-0001-9720-1076"
     affiliation: "Institute of Landscape Ecology and Resources Management (ILR), iFZ & ZEU, Justus Liebig University Giessen, Germany"

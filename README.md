@@ -84,7 +84,7 @@ When reproducing or adapting this open-hardware design for local materials or da
 
 ## Authors, Funding & Citation
 
-- **Lead Institution:** Institute of Landscape Ecology and Resources Management (ILR), Research Centre for Biosystems, Land Use and Nutrition (iFZ), Justus Liebig University Giessen, Germany (in collaboration with Agronomy & Plant Breeding, Organic Farming, Agronomy & Crop Physiology, ZALF, THWS, and Basteley).
+- **Lead Institution:** Institute of Landscape Ecology and Resources Management (ILR), Research Centre for Biosystems, Land Use and Nutrition (iFZ), Justus Liebig University Giessen, Germany (in collaboration with Department of Agronomy and Plant Breeding, Institute of Agronomy and Crop Physiology, ZEU, and ZALF).
 - **Funding:** Funded by the Deutsche Forschungsgemeinschaft (DFG) Research Unit FOR 5664 *"Agroforestry for sustainable multifunctional agriculture (FORMULA)"* (project no. `517723694`, subprojects SPZ and SP2), and supported by the EU and State of Hesse via EIP-Agri (*Integration of perennial Miscanthus strips on arable land*, `9100447-Invest-1`).
 - **How to Cite:** Please use GitHub's **"Cite this repository"** button (powered by [CITATION.cff](./CITATION.cff)) or the archived Zenodo DOI once published.
 
