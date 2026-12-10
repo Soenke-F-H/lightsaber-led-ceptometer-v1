@@ -1,6 +1,6 @@
 # Open-Hardware Low-Cost LED-Line Ceptometer (Lightsaber PAR Sensor V1)
 
-<!-- Paste your Zenodo DOI badge here after creating the first GitHub Release -->
+[![DOI](https://zenodo.org/badge/github/1491253314.svg)](https://doi.org/10.5281/zenodo.25050837)
 
 ## Overview
 
