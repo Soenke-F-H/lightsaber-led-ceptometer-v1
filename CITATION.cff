@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use these open-hardware PCB designs or technical drawings, please cite them using this metadata."
 title: "Open-Hardware Low-Cost LED-Line Ceptometer (Lightsaber PAR Sensor V1) — KiCad PCB & Technical Drawings"
 type: dataset
-version: "1.0.1"
-date-released: "2026-12-10"
+version: "1.0.2"
+date-released: "2026-12-21"
 license: CC-BY-4.0
 keywords:
   - Photosynthetically Active Radiation (PAR)
@@ -40,10 +40,17 @@ authors:
   - given-names: Christian
     family-names: Hufschild
     affiliation: "Institute of Landscape Ecology and Resources Management (ILR), iFZ, Justus Liebig University Giessen, Germany"
+  - given-names: Henning
+    family-names: Kasten
+    orcid: "https://orcid.org/0009-0000-3071-2322"
+    affiliation: "Technical University of Applied Sciences Würzburg-Schweinfurt (THWS), Germany"
   - given-names: Philipp
     family-names: Kraft
     orcid: "https://orcid.org/0000-0002-0991-8366"
     affiliation: "Institute of Landscape Ecology and Resources Management (ILR), iFZ, Justus Liebig University Giessen, Germany"
+  - given-names: Wolfgang
+    family-names: Ley
+    affiliation: "Basteley, Heuchelheim, Germany"
   - given-names: Yavar
     family-names: Vaziritabar
     orcid: "https://orcid.org/0000-0002-0459-0859"
